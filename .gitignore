@@ -1,0 +1,19 @@
+# Account data (contains personal information) - never commit this
+data.json
+data_backup.json
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
