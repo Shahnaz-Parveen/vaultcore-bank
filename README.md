@@ -34,8 +34,8 @@ A simple bank management web app built with **Python** and **Streamlit**. It sta
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Shahnaz-Parveen/vaultcore-bank.git
+cd vaultcore-bank
 ```
 
 ### 2. Install dependencies
